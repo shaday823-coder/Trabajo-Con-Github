@@ -10,7 +10,6 @@ Trabajo en Equipo con Github
 - Estudiante 3: [Sofia Oviedo]
 ---
 ## Terminos de Hardware
-## Terminos de Hardware
 ### `CPU` — Unidad Central de Procesamiento
 Es el cerebro del computador. Procesa todas las instrucciones
 que le damos al sistema. Sin el, ninguna operacion es posible.
